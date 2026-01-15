@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Model files (keep only the main one)
+anti_overfitting_mood_classifier.pkl
+
+# Large datasets
+DEAM_AUDIOS/
+*.mp3
+*.wav
+*.m4a
+*.flac
+*.ogg
+
+# Virtual environments
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+uploads/
+*.tmp
+*.temp
+
+# Logs
+*.log
+
+# Large JSON files
+*.json
+
+# Other model files
+new_smart_playlist_match/
+smart-playlist-*
+test_*.py
+analyze_*.py
+feature_*.py
+fetch_*.py
+organize_*.py
+inspect_*.py
+run_*.py
+check_*.py
+arrange_*.py
+combine_*.py
